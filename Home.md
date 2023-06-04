@@ -26,7 +26,7 @@ The application can produce report in `.xlsx` format to be opened with Excel or 
 
 # User manual 
 
-[English version](English/user-manual)
+[English version](English/User manual)
 
 
 # Developer manual
