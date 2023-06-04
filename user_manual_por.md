@@ -15,7 +15,7 @@ Ao digitar a parte inicial do nome do medicamento na guia de pesquisa, é possí
 
 Existem 3 caixas de seleção que permitem filtrar os medicamentos por disponibilidade, data de validade e estoque.
 
-![](main_filter.jpg)
+![](images/main_filter.jpg)
 
 # Definição de medicamento vs movimentação de medicamento
 
@@ -70,7 +70,7 @@ Para atualizar a definição de um medicamento, por exemplo, se houver um erro n
 
 - A aplicação abrirá uma página idêntica à do novo medicamento, mas com os campos já preenchidos com os valores atuais.
 
-![](updeate_drug.jpg)
+![](imges/update_drug.jpg)
 
 - Atualize os campos e salve o medicamento.
 

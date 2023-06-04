@@ -16,7 +16,7 @@ Typing on the initial part of the drug name in the search tab allows to search f
 
 3 checkboxes allow to filter the drugs by availability, expiration date and stock.
 
-![](main_filter.jpg)
+![](images/main_filter.jpg)
 
 # Drug definition vs drug movement
 The app defines a drug as a specific type of drug, with a specific name, dosage, date of expiration, etc.
@@ -72,7 +72,7 @@ In order to update the a drug definition, for example is a mistake is present in
 
 - The application will open a page identical to the one of the new drug, but with the fields already filled in with the current values.
 
-![](updeate_drug.jpg)
+![](images/update_drug.jpg)
 
 - Update the fields, and save the drug.
 
