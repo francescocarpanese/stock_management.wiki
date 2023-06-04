@@ -1,3 +1,3 @@
 
 
-![asdas](imaged\test1.jpg)
+![asdas](images/test1.jpg)
