@@ -1,1 +1,0 @@
-The application is composed by few GUI that can be used to register drugs entry/exit
