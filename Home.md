@@ -8,8 +8,6 @@ It is distributed for free and it is open source.
 
 Given that most of the devices in Angola are old Windows machines, the application is distributed as a standalone  `.exe` compiled for Windows 10/11.
 
-
-
 # Installation
 
 - You can find it at on [GitHub](https://github.com/francescocarpanese/stock_management/suites/13361506297/artifacts/730827101)
@@ -27,6 +25,8 @@ The application can produce report in `.xlsx` format to be opened with Excel or 
 # User manual 
 
 [English version](user_manual_eng)
+
+[Portughese version](user_manual_por)
 
 
 # Developer manual
